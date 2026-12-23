@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZYRA — Digital Marketing &amp; Ad Template Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <meta name="description" content="Create high-converting advertisements using premium ready-to-sell digital marketing templates. Live Ad Studio editor, pricing plans, and backend-ready architecture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Utility Contact Bar (Zyra Signature) -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-contacts">
+        <a href="mailto:hello@zyra.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          hello@zyra.com
+        </a>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +1 (219) 555-0114
+        </span>
+      </div>
+      <div class="top-right">
+        <span class="db-pill" title="Using dummy demo data now. Connect MySQL or PostgreSQL later via backend/.env">
+          <span class="dot"></span>
+          Demo Mode · DB Ready
+        </span>
+        <div class="social-links" aria-label="Social media">
+          <a href="#footer" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#footer" aria-label="Instagram"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#footer" aria-label="Twitter"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#footer" aria-label="LinkedIn"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand-logo" href="#home" aria-label="ZYRA Home"><img src="assets/images/zyra-logo.jpg" alt="ZYRA" style="height:38px;width:auto;mix-blend-mode:multiply;" /></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#templates">Templates</a></li>
+        <li><a href="#studio">Ad Studio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn nav-hide-mobile" data-open-modal="drafts-modal" title="Saved Drafts" aria-label="Saved Drafts">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="badge-count" id="draft-count-badge">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="open-cart-btn" title="Shopping Cart" aria-label="Shopping Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="badge-count" id="cart-count-badge">0</span>
+        </button>
+        <button type="button" class="btn btn-outline-dark btn-sm nav-hide-mobile" id="auth-btn">Sign In</button>
+        <button type="button" class="btn btn-brand btn-sm" data-open-modal="contact-modal">Contact</button>
+        <button type="button" class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <section id="home" class="hero">
+    <div id="hero-slides" class="hero-slides"></div>
+    <button type="button" class="hero-nav-btn hero-prev" id="hero-prev" aria-label="Previous slide">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button type="button" class="hero-nav-btn hero-next" id="hero-next" aria-label="Next slide">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div id="hero-dots" class="hero-dots"></div>
+  </section>
+
+  <!-- About / How It Works -->
+  <section id="about" class="section-pad">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">Why ZYRA</span>
+        <h2 style="font-size:clamp(1.9rem,3vw,2.6rem); font-weight:800;">Everything You Need to Design &amp; Sell Winning Ads</h2>
+        <p style="font-size:1.03rem;">Built like a flagship digital marketing agency platform — combining a ready-to-buy ad template storefront with a live browser-based advertisement studio.</p>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="icon-circle">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <div>
+              <h4>Studio-Grade Ad Templates</h4>
+              <p>Browse proven formats for Flash Sales, Product Drops, Instagram Stories, and Google Display Banners — each with clear pricing.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon-circle">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <div>
+              <h4>Live In-Browser Ad Creator</h4>
+              <p>Swap headlines, offer prices, brand colors, layout styles, and upload your own product photo — then download crisp PNGs instantly.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon-circle">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <div>
+              <h4>Backend &amp; Database Ready</h4>
+              <p>Includes a clean REST API scaffold and 13-table MySQL/PostgreSQL schema so you can connect your live credentials in minutes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-media">
+        <img src="assets/images/about-team.jpg" alt="Creative digital marketing team collaborating over ad templates" loading="lazy" />
+        <div class="about-badge-card">
+          <strong>4.8×</strong>
+          <span>Average Campaign ROAS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestone Counter Band (Signature Zyra Orange Strip) -->
+  <section class="milestone-band">
+    <div class="container milestone-grid">
+      <div class="milestone-item">
+        <div class="display-num" data-count-to="90" data-suffix="K+">0</div>
+        <p>Ads Created in Studio</p>
+      </div>
+      <div class="milestone-item">
+        <div class="display-num" data-count-to="450" data-suffix="+">0</div>
+        <p>Premium Ad Templates</p>
+      </div>
+      <div class="milestone-item">
+        <div class="display-num" data-count-to="120" data-suffix="+">0</div>
+        <p>Active Agency Brands</p>
+      </div>
+      <div class="milestone-item">
+        <div class="display-num" data-count-to="380" data-suffix="K+">0</div>
+        <p>High-Res PNG Downloads</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Template Marketplace & Dummy Price List -->
+  <section id="templates" class="section-pad section-light">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Templates &amp; Price List</span>
+        <h2>Ready-to-Launch Advertisement Templates</h2>
+        <p>Demo catalog with transparent pricing. Click <strong>Customize</strong> to open any template live inside the Ad Studio, or add it directly to your cart.</p>
+      </div>
+
+      <div class="market-toolbar">
+        <div id="category-pills" class="filter-pills"></div>
+        <div class="market-controls">
+          <input type="search" id="template-search" class="control-input" placeholder="Search templates..." aria-label="Search templates" />
+          <select id="template-sort" class="control-input" aria-label="Sort templates">
+            <option value="popular">Most Popular</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="newest">Newest Drops</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="templates-grid" class="templates-grid"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Live Ad Creator Studio -->
+  <section id="studio" class="section-pad section-dark">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Interactive Ad Studio</span>
+        <h2>Create Your Own Advertisement Live</h2>
+        <p>Edit copy, switch aspect ratios, drop in your own product photo, and export a crisp high-resolution PNG advertisement directly from your browser.</p>
+      </div>
+
+      <div class="studio-shell">
+        <!-- Left Control Panel -->
+        <aside class="studio-panel" aria-label="Ad customization controls">
+          <div class="studio-group">
+            <div class="studio-label"><span>Base Template</span></div>
+            <select id="st-template-select" class="studio-select"></select>
+            <div class="studio-label" style="margin-top:10px;"><span>Draft Name</span></div>
+            <input type="text" id="st-design-title" class="studio-input" placeholder="e.g. Weekend Flash Ad" />
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-label"><span>Aspect Ratio / Size</span></div>
+            <div class="chip-grid">
+              <button type="button" class="chip-btn active" data-studio-ratio="1:1">Square 1:1</button>
+              <button type="button" class="chip-btn" data-studio-ratio="4:5">Poster 4:5</button>
+              <button type="button" class="chip-btn" data-studio-ratio="9:16">Story 9:16</button>
+              <button type="button" class="chip-btn" data-studio-ratio="16:9">Banner 16:9</button>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-label"><span>Layout Style</span></div>
+            <div class="chip-grid">
+              <button type="button" class="chip-btn active" data-studio-layout="split">Bold Split</button>
+              <button type="button" class="chip-btn" data-studio-layout="glass">Glass Card</button>
+              <button type="button" class="chip-btn" data-studio-layout="centered">Centered</button>
+              <button type="button" class="chip-btn" data-studio-layout="corner">Corner Bar</button>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-row-2">
+              <div>
+                <div class="studio-label"><span>Brand</span></div>
+                <input type="text" id="st-brand" class="studio-input" />
+              </div>
+              <div>
+                <div class="studio-label"><span>Offer Badge</span></div>
+                <input type="text" id="st-badge" class="studio-input" />
+              </div>
+            </div>
+            <div class="studio-label" style="margin-top:10px;"><span>Headline</span></div>
+            <input type="text" id="st-headline" class="studio-input" />
+            <div class="studio-label" style="margin-top:10px;"><span>Subheadline</span></div>
+            <textarea id="st-subheadline" class="studio-textarea" rows="2"></textarea>
+            <div class="studio-row-2" style="margin-top:10px;">
+              <div>
+                <div class="studio-label"><span>CTA Button</span></div>
+                <input type="text" id="st-cta" class="studio-input" />
+              </div>
+              <div>
+                <div class="studio-label"><span>Offer Price</span></div>
+                <input type="text" id="st-price" class="studio-input" placeholder="$99" />
+              </div>
+            </div>
+            <div class="studio-label" style="margin-top:10px;"><span>Original Price (Optional)</span></div>
+            <input type="text" id="st-compare-price" class="studio-input" placeholder="$149" />
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-label"><span>Accent Color</span></div>
+            <div class="swatch-row">
+              <div id="st-color-swatches" style="display:flex; gap:8px; flex-wrap:wrap;"></div>
+              <input type="color" id="st-accent-picker" class="color-picker-input" title="Pick custom color" />
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-label"><span>Background Photo / Gradient</span></div>
+            <div id="st-bg-presets" class="bg-preset-grid"></div>
+            <label class="upload-label" for="st-photo-upload">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              Upload Your Product Photo
+            </label>
+            <input type="file" id="st-photo-upload" accept="image/*" hidden />
+          </div>
+
+          <div class="studio-group">
+            <div class="studio-label"><span>Dark Overlay</span><span id="st-overlay-val">52%</span></div>
+            <input type="range" id="st-overlay" min="0" max="85" value="52" style="width:100%; accent-color:var(--brand);" />
+            <div class="studio-label" style="margin-top:10px;"><span>Headline Scale</span><span id="st-font-scale-val">100%</span></div>
+            <input type="range" id="st-font-scale" min="70" max="130" value="100" style="width:100%; accent-color:var(--brand);" />
+          </div>
+        </aside>
+
+        <!-- Right Live Canvas Stage -->
+        <div class="studio-stage-card">
+          <div class="studio-stage-top">
+            <span class="studio-live-pill">Live Studio Preview</span>
+            <span id="studio-dim-label">Square 1:1 · 1080 × 1080 px</span>
+          </div>
+
+          <div class="studio-canvas-area">
+            <div id="studio-canvas-frame" class="studio-canvas-frame" data-ratio="1:1"></div>
+          </div>
+
+          <div class="studio-stage-actions">
+            <div class="studio-btn-group">
+              <button type="button" class="btn btn-brand" id="studio-download-btn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download PNG
+              </button>
+              <button type="button" class="btn btn-outline-light" id="studio-save-btn">Save Draft</button>
+              <button type="button" class="btn btn-outline-light" id="studio-reset-btn">Reset</button>
+            </div>
+            <button type="button" class="btn btn-dark" style="border:1px solid rgba(255,255,255,0.22);" id="studio-add-cart-btn">Add Custom Ad · $19</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Plans / Bundles -->
+  <section id="pricing" class="section-pad section-light">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pricing Plans</span>
+        <h2>Simple, Transparent Pricing for Every Team</h2>
+        <p>Buy single templates above, or unlock unlimited downloads and saved cloud drafts with a monthly or annual plan.</p>
+        <div class="billing-toggle">
+          <span>Monthly</span>
+          <button type="button" class="switch" id="billing-switch" aria-label="Toggle annual billing"></button>
+          <span>Annual <span class="save-chip">Save 20%</span></span>
+        </div>
+      </div>
+
+      <div id="pricing-grid" class="pricing-grid"></div>
+    </div>
+  </section>
+
+  <!-- Services Grid (Zyra 3×2 Signature) -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Services</span>
+        <h2>What We Do</h2>
+        <p>Beyond self-serve templates, our creative strategists design bespoke ad campaigns tailored for rapid revenue growth.</p>
+      </div>
+      <div id="services-grid" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials (Dark Atmospheric Zyra Slider) -->
+  <section id="reviews" class="section-pad reviews-section">
+    <div class="container">
+      <div id="review-card" class="review-card"></div>
+      <div id="review-dots" class="review-dots"></div>
+    </div>
+  </section>
+
+  <!-- Blog / Marketing Playbook -->
+  <section id="blog" class="section-pad section-light">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Marketing Playbook</span>
+        <h2>Latest Growth Guides &amp; Ad Tips</h2>
+        <p>Actionable frameworks to turn every template into higher click-through rates and lower acquisition cost.</p>
+      </div>
+      <div id="blog-grid" class="blog-grid"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="#home" aria-label="ZYRA Home" style="color:#fff;"><img src="assets/images/zyra-logo.jpg" alt="ZYRA" style="height:38px;width:auto;border-radius:6px;" /></a>
+          <p style="margin:14px 0 18px; max-width:340px;">A premium digital marketing &amp; ad-template creation platform designed for modern brands, solo creators, and agencies.</p>
+          <div class="social-links">
+            <a href="#footer" aria-label="Facebook"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#footer" aria-label="Instagram"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+            <a href="#footer" aria-label="Twitter"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#footer" aria-label="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#templates">Templates Catalog</a></li>
+            <li><a href="#studio">Live Ad Studio</a></li>
+            <li><a href="#pricing">Pricing Plans</a></li>
+            <li><a href="#services">Agency Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Formats</h4>
+          <ul class="footer-links">
+            <li><a href="#studio">Square Ads (1:1)</a></li>
+            <li><a href="#studio">Poster Feed (4:5)</a></li>
+            <li><a href="#studio">Stories &amp; Reels (9:16)</a></li>
+            <li><a href="#studio">Display Banner (16:9)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Weekly Template Drops</h4>
+          <p style="margin:0; font-size:0.9rem;">Get fresh marketing templates &amp; promo codes straight to your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="you@company.com" required />
+            <button type="submit" class="btn btn-brand btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ZYRA. Demo Frontend · Ready for MySQL / PostgreSQL backend.</span>
+        <span>Promo codes: <strong style="color:#fff;">SAVE20</strong> · <strong style="color:#fff;">WELCOME10</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h3 style="margin:0;">Your Cart</h3>
+      <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cart-items-body"></div>
+    <div class="drawer-foot">
+      <div class="coupon-row">
+        <input type="text" id="coupon-input" class="control-input" style="flex:1;" placeholder="Promo code (SAVE20)" />
+        <button type="button" class="btn btn-dark btn-sm" id="apply-coupon-btn">Apply</button>
+      </div>
+      <small id="coupon-status" style="display:block; color:var(--brand); font-weight:600; margin-bottom:10px;">Tip: Try promo code SAVE20</small>
+      <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">$0</strong></div>
+      <div class="summary-row"><span>Discount</span><strong id="cart-discount">$0</strong></div>
+      <div class="summary-row"><span>Tax (8%)</span><strong id="cart-tax">$0</strong></div>
+      <div class="summary-row total"><span>Total</span><span id="cart-total">$0</span></div>
+      <button type="button" class="btn btn-brand btn-block" style="margin-top:12px;" id="checkout-btn">Proceed to Demo Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Shared Modal Backdrop -->
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal-wrap" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="checkout-title" style="margin:0;">Demo Checkout</h3>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="checkout-form">
+          <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">No real payment is charged in Demo Mode. Submitting creates a demo order mapped to the <code>orders</code> &amp; <code>order_items</code> tables.</p>
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" name="name" class="studio-input" required placeholder="Alex Morgan" />
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" name="email" class="studio-input" required placeholder="alex@brand.com" />
+          </div>
+          <div class="studio-row-2">
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" name="phone" class="studio-input" placeholder="+1 555 0199" />
+            </div>
+            <div class="form-group">
+              <label>Company</label>
+              <input type="text" name="company" class="studio-input" placeholder="Brand Inc." />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-brand btn-block btn-lg">Complete Demo Order · <span id="checkout-total-label">$0</span></button>
+        </form>
+        <div id="checkout-success" style="display:none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Drafts Modal -->
+  <div class="modal-wrap" id="drafts-modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 style="margin:0;">Saved Ad Drafts</h3>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="drafts-list"></div>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Demo) -->
+  <div class="modal-wrap" id="auth-modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 style="margin:0;">Sign In / Create Account (Demo)</h3>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="auth-form">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" name="name" class="studio-input" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" class="studio-input" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label>Password (Demo)</label>
+            <input type="password" name="password" class="studio-input" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-brand btn-block">Continue to ZYRA</button>
+          <p style="margin:12px 0 0; font-size:0.8rem; color:var(--muted); text-align:center;">Mapped to <code>users</code> table &amp; <code>POST /api/auth/login</code> once DB credentials are connected.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div class="modal-wrap" id="contact-modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 style="margin:0;">Get in Touch</h3>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="contact-form">
+          <div class="studio-row-2">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" name="name" class="studio-input" required placeholder="John Doe" />
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" name="email" class="studio-input" required placeholder="john@company.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Service Needed</label>
+            <select name="service" class="studio-select">
+              <option value="Custom Ad Templates">Custom Ad Templates</option>
+              <option value="Digital Marketing Campaign">Digital Marketing Campaign</option>
+              <option value="Agency Unlimited Plan">Agency Unlimited Plan</option>
+              <option value="Brand Identity">Brand Identity</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Project Details *</label>
+            <textarea name="message" class="studio-textarea" rows="3" required placeholder="Tell us about your brand, products, or target ad platforms..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-brand btn-block">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/studio.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
